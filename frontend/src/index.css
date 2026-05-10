@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    
+    /* Navy Blue */
+    --primary: 224 64% 33%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Sky Blue */
+    --secondary: 199 89% 48%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    
+    --accent: 199 89% 48%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 224 64% 33%;
+    
+    --radius: 0.75rem;
+
+    /* Responsive Typography Clamps */
+    --fs-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+    --fs-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
+    --fs-base: clamp(1rem, 0.95rem + 0.5vw, 1.125rem);
+    --fs-lg: clamp(1.125rem, 1.05rem + 0.7vw, 1.25rem);
+    --fs-xl: clamp(1.25rem, 1.15rem + 1vw, 1.5rem);
+    --fs-2xl: clamp(1.5rem, 1.3rem + 1.5vw, 2rem);
+    --fs-3xl: clamp(1.875rem, 1.5rem + 2vw, 2.5rem);
+    --fs-4xl: clamp(2.25rem, 1.8rem + 3vw, 3.5rem);
+    --fs-5xl: clamp(3rem, 2.5rem + 4vw, 4.5rem);
+  }
+  
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    
+    --primary: 224 64% 45%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 199 89% 48%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    
+    --accent: 199 89% 48%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+    
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 224 64% 45%;
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", sans-serif;
+    font-size: var(--fs-base);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  h1 { font-size: var(--fs-5xl); font-weight: 800; line-height: 1.1; text-wrap: balance; }
+  h2 { font-size: var(--fs-4xl); font-weight: 700; line-height: 1.2; text-wrap: balance; }
+  h3 { font-size: var(--fs-3xl); font-weight: 700; line-height: 1.3; text-wrap: balance; }
+  h4 { font-size: var(--fs-2xl); font-weight: 600; line-height: 1.4; text-wrap: balance; }
+  h5 { font-size: var(--fs-xl); font-weight: 600; line-height: 1.5; text-wrap: balance; }
+  h6 { font-size: var(--fs-lg); font-weight: 600; line-height: 1.5; text-wrap: balance; }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full;
+  }
+  
+  .card-elevated {
+    @apply bg-card rounded-2xl p-5 sm:p-6 lg:p-8 shadow-lg shadow-primary/5 transition-all duration-300 border border-border/50;
+  }
+  
+  .card-subtle {
+    @apply bg-muted rounded-xl p-5 sm:p-6 lg:p-8 transition-all duration-300;
+  }
+  
+  .btn-transition {
+    @apply transition-all duration-200 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .input-focus {
+    @apply focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:outline-none transition-shadow;
+  }
+  
+  .section-spacing {
+    @apply py-12 sm:py-16 md:py-20 lg:py-24;
+  }
+}

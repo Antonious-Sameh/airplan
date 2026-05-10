@@ -1,0 +1,134 @@
+[
+  {
+    "id": "FL001",
+    "airline": "Emirates",
+    "from": "New York",
+    "to": "Dubai",
+    "date": "2026-05-15",
+    "time": "14:30",
+    "price": 847.00,
+    "seats": 23,
+    "duration": "12h 45m"
+  },
+  {
+    "id": "FL002",
+    "airline": "Delta Airlines",
+    "from": "Los Angeles",
+    "to": "Tokyo",
+    "date": "2026-05-18",
+    "time": "09:15",
+    "price": 1129.00,
+    "seats": 12,
+    "duration": "11h 20m"
+  },
+  {
+    "id": "FL003",
+    "airline": "British Airways",
+    "from": "London",
+    "to": "Singapore",
+    "date": "2026-05-20",
+    "time": "22:45",
+    "price": 923.00,
+    "seats": 31,
+    "duration": "13h 10m"
+  },
+  {
+    "id": "FL004",
+    "airline": "Qatar Airways",
+    "from": "Paris",
+    "to": "Sydney",
+    "date": "2026-05-22",
+    "time": "18:00",
+    "price": 1456.00,
+    "seats": 8,
+    "duration": "19h 35m"
+  },
+  {
+    "id": "FL005",
+    "airline": "Singapore Airlines",
+    "from": "Singapore",
+    "to": "San Francisco",
+    "date": "2026-05-25",
+    "time": "01:20",
+    "price": 1087.00,
+    "seats": 19,
+    "duration": "14h 50m"
+  },
+  {
+    "id": "FL006",
+    "airline": "Lufthansa",
+    "from": "Frankfurt",
+    "to": "Mumbai",
+    "date": "2026-05-27",
+    "time": "11:40",
+    "price": 678.00,
+    "seats": 27,
+    "duration": "7h 25m"
+  },
+  {
+    "id": "FL007",
+    "airline": "Air France",
+    "from": "Paris",
+    "to": "New York",
+    "date": "2026-05-28",
+    "time": "16:55",
+    "price": 734.00,
+    "seats": 15,
+    "duration": "8h 15m"
+  },
+  {
+    "id": "FL008",
+    "airline": "Cathay Pacific",
+    "from": "Hong Kong",
+    "to": "London",
+    "date": "2026-05-30",
+    "time": "23:30",
+    "price": 1203.00,
+    "seats": 6,
+    "duration": "13h 40m"
+  },
+  {
+    "id": "FL009",
+    "airline": "Turkish Airlines",
+    "from": "Istanbul",
+    "to": "Bangkok",
+    "date": "2026-06-02",
+    "time": "03:15",
+    "price": 589.00,
+    "seats": 34,
+    "duration": "9h 05m"
+  },
+  {
+    "id": "FL010",
+    "airline": "United Airlines",
+    "from": "Chicago",
+    "to": "Rome",
+    "date": "2026-06-05",
+    "time": "19:20",
+    "price": 812.00,
+    "seats": 21,
+    "duration": "9h 50m"
+  },
+  {
+    "id": "FL011",
+    "airline": "ANA",
+    "from": "Tokyo",
+    "to": "Los Angeles",
+    "date": "2026-06-08",
+    "time": "17:45",
+    "price": 1034.00,
+    "seats": 14,
+    "duration": "10h 30m"
+  },
+  {
+    "id": "FL012",
+    "airline": "Etihad Airways",
+    "from": "Abu Dhabi",
+    "to": "Melbourne",
+    "date": "2026-06-10",
+    "time": "08:25",
+    "price": 1167.00,
+    "seats": 9,
+    "duration": "12h 15m"
+  }
+]

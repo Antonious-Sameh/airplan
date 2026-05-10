@@ -1,0 +1,35 @@
+[
+  {
+    "id": "BK001",
+    "flightId": "FL001",
+    "route": "New York → Dubai",
+    "date": "2026-05-15",
+    "seats": 2,
+    "status": "confirmed",
+    "passengerName": "Maya Chen",
+    "email": "maya.chen@email.com",
+    "phone": "+1 555-0123"
+  },
+  {
+    "id": "BK002",
+    "flightId": "FL003",
+    "route": "London → Singapore",
+    "date": "2026-05-20",
+    "seats": 1,
+    "status": "confirmed",
+    "passengerName": "Raj Patel",
+    "email": "raj.patel@email.com",
+    "phone": "+44 20 7123 4567"
+  },
+  {
+    "id": "BK003",
+    "flightId": "FL007",
+    "route": "Paris → New York",
+    "date": "2026-05-28",
+    "seats": 3,
+    "status": "pending",
+    "passengerName": "Lucia Torres",
+    "email": "lucia.torres@email.com",
+    "phone": "+33 1 42 12 34 56"
+  }
+]

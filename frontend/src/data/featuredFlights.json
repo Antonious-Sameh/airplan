@@ -1,0 +1,38 @@
+[
+  {
+    "id": "FL001",
+    "airline": "Emirates",
+    "from": "New York",
+    "to": "Dubai",
+    "date": "2026-05-15",
+    "time": "14:30",
+    "price": 847.00,
+    "seats": 23,
+    "duration": "12h 45m",
+    "discount": "17% off"
+  },
+  {
+    "id": "FL003",
+    "airline": "British Airways",
+    "from": "London",
+    "to": "Singapore",
+    "date": "2026-05-20",
+    "time": "22:45",
+    "price": 923.00,
+    "seats": 31,
+    "duration": "13h 10m",
+    "discount": "12% off"
+  },
+  {
+    "id": "FL005",
+    "airline": "Singapore Airlines",
+    "from": "Singapore",
+    "to": "San Francisco",
+    "date": "2026-05-25",
+    "time": "01:20",
+    "price": 1087.00,
+    "seats": 19,
+    "duration": "14h 50m",
+    "discount": "23% off"
+  }
+]
